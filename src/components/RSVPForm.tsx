@@ -20,7 +20,6 @@ export const RSVPForm: React.FC = () => {
     attending: true,
     guestsCount: 1,
     side: 'both',
-    message: '',
     dietaryRequirements: '',
   });
 
@@ -210,7 +209,6 @@ export const RSVPForm: React.FC = () => {
                         attending: true,
                         guestsCount: 1,
                         side: 'both',
-                        message: '',
                         dietaryRequirements: '',
                       });
                     }}
@@ -403,28 +401,6 @@ export const RSVPForm: React.FC = () => {
                     </div>
                   </div>
                 )}
-
-                {/* Message to Couple */}
-                <div>
-                  <label
-                    htmlFor="rsvp-message"
-                    className="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2"
-                  >
-                    Lời Nhắn Gửi
-                  </label>
-                  <div className="relative">
-                    <textarea
-                      id="rsvp-message"
-                      rows={3}
-                      placeholder="Gửi lời chúc mừng hoặc nhắn gửi yêu thương tới Phan Long & Thùy Linh..."
-                      value={formData.message}
-                      onChange={(e) =>
-                        setFormData({ ...formData, message: e.target.value })
-                      }
-                      className="w-full p-3 rounded-xl border border-stone-200 bg-stone-50/50 text-stone-900 text-sm focus:outline-hidden focus:ring-2 focus:ring-rose-500 focus:bg-white transition-all resize-none"
-                    />
-                  </div>
-                </div>
 
                 {/* Submit Button */}
                 <button
