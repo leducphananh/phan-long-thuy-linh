@@ -136,6 +136,11 @@ export const Footer: React.FC<FooterProps> = ({ couple }) => {
             Trọn vẹn tình yêu &amp; hạnh phúc trăm năm
           </span>
         </div>
+
+        <p className="mt-3 text-center text-xs text-amber-200/85 font-serif italic tracking-wide flex items-center justify-center gap-1.5">
+          <span>From gia đình nhỏ của Khoai with love</span>
+          <Heart className="w-3 h-3 fill-rose-400 text-rose-400 inline shrink-0" />
+        </p>
       </div>
     </footer>
   );
